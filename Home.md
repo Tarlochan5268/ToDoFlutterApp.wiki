@@ -1,3 +1,5 @@
 Welcome to the TODOFlutterApp wiki!
 # Observations
-- Here begin observations from the project
+- Hold _**CTRL**_ over the widget and will highlight its properties
+- Or to know more info on Widget in Android Studio go to menu selecting the widget and click **Open documentation**.
+
